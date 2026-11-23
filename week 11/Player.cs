@@ -57,7 +57,7 @@ public class Player : MonoBehaviour
         {
             transform.position = new Vector3(transform.position.x * -1, transform.position.y, 0);
         }
-        //Player cannot go above the above the bottom line or above the middle of the screen
+        
         if (transform.position.y < -verticalScreenLimit)
         {
             transform.position = new Vector3(transform.position.x, -verticalScreenLimit, 0);
